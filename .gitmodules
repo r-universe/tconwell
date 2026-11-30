@@ -13,7 +13,7 @@
 	url = https://github.com/tconwell/html5
 [submodule "pgTools"]
 	path = pgTools
-	url = https://github.com/tconwell/pgtools
+	url = https://github.com/cran/pgTools
 [submodule "sqlHelpers"]
 	path = sqlHelpers
 	url = https://github.com/cran/sqlHelpers
@@ -22,7 +22,7 @@
 	url = https://github.com/cran/textTools
 [submodule "toolbox"]
 	path = toolbox
-	url = https://github.com/tconwell/toolbox
+	url = https://github.com/cran/toolbox
 [submodule "webdeveloper"]
 	path = webdeveloper
 	url = https://github.com/tconwell/webdeveloper
